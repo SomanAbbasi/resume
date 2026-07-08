@@ -1,5 +1,6 @@
 import Navbar from "@/components/portfolio/Navbar";
 import Contact from "@/components/portfolio/Contact";
+import SiteFooter from "@/components/portfolio/SiteFooter";
 import SEO from "@/components/SEO";
 import { personalInfo } from "@/lib/data";
 
@@ -15,6 +16,7 @@ const ContactPage = () => {
       <main className="pt-24">
         <Contact />
       </main>
+      <SiteFooter />
     </div>
   );
 };

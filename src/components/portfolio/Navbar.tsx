@@ -4,6 +4,7 @@ import { Menu, Moon, Sun, X } from "lucide-react";
 import { useTheme } from "next-themes";
 import { Link, useLocation } from "react-router-dom";
 import { navLinks, personalInfo } from "@/lib/data";
+import { profileImageAlt } from "@/lib/seo";
 
 const Navbar = () => {
   const [active, setActive] = useState("");
@@ -13,6 +14,11 @@ const Navbar = () => {
   const { resolvedTheme, setTheme } = useTheme();
   const isDark = resolvedTheme !== "light";
   const location = useLocation();
+  const profileSrc =
+    resolvedTheme === "light"
+      ? personalInfo.profileImageLight
+      : personalInfo.profileImageDark;
+  const [imageLoadFailed, setImageLoadFailed] = useState(false);
 
   const initials = personalInfo.name
     .split(" ")
@@ -21,6 +27,10 @@ const Navbar = () => {
     .join("")
     .slice(0, 2)
     .toUpperCase();
+
+  useEffect(() => {
+    setImageLoadFailed(false);
+  }, [profileSrc]);
 
   useEffect(() => {
     const onScroll = () => {
@@ -46,8 +56,28 @@ const Navbar = () => {
       }`}
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-3">
-          <span className="text-xl font-bold gradient-text">{initials}</span>
+        <Link to="/" className="flex items-center gap-3 group">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full border border-border">
+            {!imageLoadFailed ? (
+              <img
+                src={profileSrc}
+                alt={profileImageAlt}
+                className="h-full w-full object-cover object-[50%_28%]"
+                loading="eager"
+                onError={() => setImageLoadFailed(true)}
+              />
+            ) : (
+              <span className="text-sm font-bold gradient-text">{initials}</span>
+            )}
+          </span>
+          <span className="hidden sm:block">
+            <span className="block text-sm font-semibold text-foreground group-hover:text-primary transition-colors">
+              {personalInfo.name}
+            </span>
+            <span className="block text-xs text-muted-foreground max-w-[11rem] truncate">
+              {personalInfo.title}
+            </span>
+          </span>
         </Link>
 
         <div className="flex items-center gap-2">

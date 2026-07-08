@@ -1,5 +1,6 @@
 import Navbar from "@/components/portfolio/Navbar";
 import ProjectsSection from "@/components/portfolio/ProjectsSection";
+import SiteFooter from "@/components/portfolio/SiteFooter";
 import SEO from "@/components/SEO";
 
 const ProjectsPage = () => {
@@ -14,6 +15,7 @@ const ProjectsPage = () => {
       <main className="pt-24">
         <ProjectsSection />
       </main>
+      <SiteFooter />
     </div>
   );
 };

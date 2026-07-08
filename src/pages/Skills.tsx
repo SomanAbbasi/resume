@@ -1,5 +1,6 @@
 import Navbar from "@/components/portfolio/Navbar";
 import Skills from "@/components/portfolio/Skills";
+import SiteFooter from "@/components/portfolio/SiteFooter";
 import SEO from "@/components/SEO";
 
 const SkillsPage = () => {
@@ -14,6 +15,7 @@ const SkillsPage = () => {
       <main className="pt-24">
         <Skills />
       </main>
+      <SiteFooter />
     </div>
   );
 };

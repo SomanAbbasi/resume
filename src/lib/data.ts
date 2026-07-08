@@ -36,16 +36,18 @@ export interface Achievement {
 export const personalInfo = {
   name: "Soman Abbasi",
   fullName: "Muhammad Soman Shabbir Abbasi",
-  title: "Full-Stack Engineer & AI Integrator",
+  title: "Full-Stack Developer | AI Engineer",
   tagline:
-    "Building end-to-end applications, APIs, and intelligent workflows.",
+    "Building scalable web applications, AI agents, RAG systems, and automation workflows.",
   summary:
-    "I’m Soman Abbasi, a Full-Stack & AI Engineer focused on building scalable web applications and intelligent software systems. I work across frontend, backend, APIs, and AI integrations to create reliable and user-focused products. My experience includes modern web development, automation workflows, and building applications that combine performance, usability, and real-world impact.",
+    "Computer Science student specializing in Full-Stack Development and AI Engineering, with hands-on experience building scalable web applications, AI agents, RAG systems, and automation workflows. A proven competitive programmer with a strong foundation in algorithms and system design, seeking a Full-Stack / AI Engineer role.",
   metaDescription:
-    "I’m Soman Abbasi (Muhammad Soman Shabbir Abbasi), a Full-Stack Engineer & AI Integrator from PUCIT. I build scalable web applications, APIs, and intelligent systems with React, Next.js, TypeScript, LangChain, LangGraph, and AI agents.",
+    "I’m Soman Abbasi (Muhammad Soman Shabbir Abbasi), a Full-Stack Developer & AI Engineer from PUCIT. I build scalable web applications, AI agents, RAG systems, and intelligent workflows with React, Next.js, TypeScript, LangChain, LangGraph, and Groq.",
   profileImageLight: "/profile-light.jpeg",
   profileImageDark: "/profile-dark.jpeg",
   profileImageSeo: "/soman-abbasi-profile.jpeg",
+  phone: "+92 348 1822987",
+  location: "Lahore, Pakistan",
   email: "contact.somanabbasi@gmail.com",
   secondaryEmail: "contact@somanabbasi.tech",
   github: "https://github.com/SomanAbbasi",
@@ -60,23 +62,54 @@ export const personalInfo = {
 export const projects: Project[] = [
   {
     id: "1",
+    title: "WhatsApp Agent — Ava",
+    description:
+      "WhatsApp AI companion powered by LangGraph and Groq (Llama 3.3 70B) with Meta WhatsApp Cloud API for persona-driven replies. Features short-term SQLite memory, long-term per-user Qdrant memory, and multimodal image generation, understanding, and voice transcription/replies.",
+    image: "/projects/whatsappAgent.png",
+    imageFit: "contain",
+    techStack: [
+      "Python",
+      "LangGraph",
+      "Groq",
+      "WhatsApp Cloud API",
+      "Qdrant",
+      "FastAPI",
+      "SQLite",
+    ],
+    githubUrl: "https://github.com/SomanAbbasi/Whatsapp-Agent",
+    liveUrl:
+      "https://www.linkedin.com/posts/soman-abbasi-a1820b344_ai-agenticai-langgraph-activity-7480615308953636864-ctZb?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFYsJ_QBqqXdUJ0xpJqpqJ2F6z-_oo66ahY",
+    featured: true,
+  },
+  {
+    id: "3",
+    title: "Agentic RAG System Chatbot",
+    description:
+      "A production-ready multi-agent AI system using LangChain, Groq, RAG, and ReAct architecture with web search, validation loops, and Streamlit UI for self-correcting intelligent responses.",
+    image: "/projects/agentic_rag_system.png",
+    imageFit: "contain",
+    techStack: ["Python", "LangChain", "LangGraph", "Groq", "Streamlit"],
+    githubUrl: "https://github.com/SomanAbbasi/Agentic-RAG-System-Chatbot-",
+  },
+  {
+    id: "4",
+    title: "Slack Clone",
+    description:
+      "Real-time messaging platform with workspace and channel architecture, role-based permissions, live synchronization, and a responsive UI.",
+    image: "/projects/nexus.jpg",
+    techStack: ["Next.js", "TypeScript", "Convex"],
+  },
+  {
+    id: "5",
     title: "Fast-Food Restaurant Platform",
     description:
-      "Production-ready food ordering platform with authentication, cart management, order tracking, and an admin panel with full CRUD.",
+      "Full-stack food ordering application with JWT authentication, dynamic menu management, order tracking, and an admin dashboard for restaurant operations.",
     image: "/projects/quickbites.png",
     techStack: ["MongoDB", "Express.js", "React", "Node.js"],
     liveUrl: "https://quickbites-flame.vercel.app/",
   },
   {
-    id: "2",
-    title: "Slack Clone — Real-Time Collaboration App",
-    description:
-      "Real-time chat platform with multi-workspace channels, direct messaging, role-based access control, file sharing, and live data synchronization.",
-    image: "/projects/nexus.jpg",
-    techStack: ["Next.js", "TypeScript", "Convex DB"],
-  },
-  {
-    id: "3",
+    id: "6",
     title: "Hospital Website with SEO Optimisation",
     description:
       "High-performance, SEO-optimised site with structured content and dynamic doctor profile pages.",
@@ -87,18 +120,7 @@ export const projects: Project[] = [
     liveUrl: "https://ruhanmedicalcomplex.com/",
   },
   {
-    id: "4",
-    title: "Agentic RAG System Chatbot",
-    description:
-      "A production-ready multi-agent AI system using LangChain, Groq, RAG, and ReAct architecture with web search, validation loops, and Streamlit UI for self-correcting intelligent responses.",
-    image: "/projects/agentic_rag_system.png",
-    imageFit: "contain",
-    techStack: ["Python", "LangChain", "LangGraph", "Groq", "Streamlit"],
-    githubUrl: "https://github.com/SomanAbbasi/Agentic-RAG-System-Chatbot-",
-
-  },
-   {
-    id: "5",
+    id: "7",
     title: "Code Optimizer",
     description:
       "AI-powered tool that analyzes your code, detects inefficiencies, and returns an optimized version instantly.",
@@ -117,7 +139,7 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     name: "Frontend",
-    skills: ["React", "Next.js", "HTML5", "CSS3", "Tailwind CSS", "SASS"],
+    skills: ["React.js", "Next.js", "HTML5", "CSS3", "Tailwind CSS"],
   },
   {
     name: "Backend",
@@ -128,71 +150,69 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       "LangChain",
       "LangGraph",
-      "OpenAI API",
-      "Gemini API",
+      "n8n",
+      "OpenAI",
+      "Gemini",
       "Groq",
       "Hugging Face",
-      "RAG Systems",
+      "RAG",
       "AI Agents",
       "Prompt Engineering",
+      "MCP",
     ],
   },
   {
     name: "Databases",
+    skills: ["PostgreSQL", "MySQL", "MongoDB", "Convex"],
+  },
+  {
+    name: "Vector & Infra",
+    skills: ["FAISS", "ChromaDB", "Pinecone", "Docker"],
+  },
+  {
+    name: "Tools",
+    skills: ["Git", "GitHub", "Linux", "Postman"],
+  },
+  {
+    name: "Competitive Programming",
     skills: [
-      "PostgreSQL",
-      "MySQL",
-      "MongoDB",
-      "Convex",
-      "Supabase",
-      "Vector Databases (FAISS, ChromaDB, Pinecone)",
+      "ICPC Regionalist",
+      "Codeforces Pupil",
+      "300+ LeetCode Problems (~Rating 1200)",
     ],
-  },
-  {
-    name: "DevOps / Tools",
-    skills: ["Git", "GitHub", "Docker", "Linux", "Postman"],
-  },
-  {
-    name: "Other",
-    skills: ["GraphQL", "Redis", "Figma"],
   },
 ];
 
 export const experiences: Experience[] = [
-
   {
     id: "1",
     title: "Full-Stack Developer Intern (AI Integrations)",
     organization: "SKAFS International (Pvt) Ltd",
-    duration: "Jan 2026 - Present",
+    duration: "June 2026 - Present",
     location: "Lahore, Pakistan",
     points: [
-      "Engineered full-stack applications with AI-powered workflows, integrating LLM chatbots, RAG pipelines, and multi-agent orchestration systems into production environments",
-      "Developed and deployed end-to-end AI agent systems using LangChain and LangGraph with memory, tool execution, and validation layers",
-      "Integrated backend APIs and optimized system reliability, scalability, and AI response quality across application workflows",
+      "Engineered full-stack applications with AI-powered workflows, integrating LLM-based chatbots, RAG pipelines, and multi-agent orchestration systems into production environments",
+      "Developed and deployed end-to-end AI agent systems using LangChain and LangGraph, enabling autonomous task execution with memory, tool use, and validation layers",
     ],
     type: "work",
   },
-
   {
     id: "2",
-    title: "Full-Stack Freelance Developer",
+    title: "Full-Stack Developer",
     organization: "Freelance",
-    duration: "2026 - Present",
+    duration: "2025",
     location: "Remote",
     points: [
-      "Delivered MERN / Next.js web applications for clients, including food ordering and hospital management platforms",
-      "Collaborated directly with clients to gather requirements, iterate on designs, and deliver production-ready solutions",
-      "Contributed to a real-world music streaming application (Tswangi Music App), implementing API integrations and building frontend interfaces connected to backend services",
+      "Delivered multiple MERN and Next.js client projects, including a full-featured food ordering platform and a healthcare management application with authentication and role-based access",
+      "Collaborated on a real-world music streaming application (Tswangi Music App), implementing API integrations and building the frontend interface connected to backend services",
     ],
     type: "work",
   },
-
   {
     id: "3",
-    title: "Bachelor of Science in Computer Science | CGPA: 3.76",
+    title: "Bachelor of Science in Computer Science",
     organization: "PUCIT, University of the Punjab",
-    duration: "2024 - 2028",
+    duration: "Expected 2028",
     location: "Lahore, Pakistan",
     points: [
       "Focused on core CS fundamentals including data structures, algorithms, and database systems",
@@ -212,20 +232,20 @@ export const achievements: Achievement[] = [
   {
     id: "1",
     title: "LeetCode",
-    description: "Data Structures & Algorithms practice across core topics",
+    description: "300+ Problems Solved (~Rating 1200)",
     icon: "trophy",
     url: "https://leetcode.com/u/SomanAbbasi/",
   },
   {
     id: "2",
     title: "Codeforces",
-    description: "Consistent performance across rated rounds",
+    description: "Pupil",
     icon: "medal",
     url: "https://codeforces.com/profile/Soman_Abbasi",
   },
   {
     id: "3",
-    title: "ICPC Regional Contest (2026)",
+    title: "ICPC Regional Contest",
     description: "Regionalist",
     icon: "medal",
     url: "https://www.linkedin.com/posts/syed-ahmad-raza-226559335_from-a-last-minute-ac-in-the-qualifiers-activity-7425235882430980097-g2pd?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFYsJ_QBqqXdUJ0xpJqpqJ2F6z-_oo66ahY",

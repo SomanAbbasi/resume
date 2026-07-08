@@ -62,8 +62,8 @@ export default function SEO({
 
 function personalInfoKeywords() {
   return [
-    "Full-Stack Engineer",
-    "AI Integrator",
+    "Full-Stack Developer",
+    "AI Engineer",
     "Software Engineer",
     "React",
     "Next.js",

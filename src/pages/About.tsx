@@ -1,5 +1,6 @@
 import Navbar from "@/components/portfolio/Navbar";
 import PortfolioAbout from "@/components/portfolio/About";
+import SiteFooter from "@/components/portfolio/SiteFooter";
 import SEO from "@/components/SEO";
 import { personalInfo } from "@/lib/data";
 
@@ -15,6 +16,7 @@ const AboutPage = () => {
       <main className="pt-24">
         <PortfolioAbout />
       </main>
+      <SiteFooter />
     </div>
   );
 };

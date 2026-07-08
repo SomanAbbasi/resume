@@ -14,27 +14,31 @@ export const alternateNames = [
 ] as const;
 
 export const defaultTitle =
-  "Muhammad Soman Shabbir Abbasi (Soman Abbasi) | Full-Stack Engineer & AI Integrator";
+  "Muhammad Soman Shabbir Abbasi (Soman Abbasi) | Full-Stack Developer & AI Engineer";
 
 export const defaultDescription = personalInfo.metaDescription;
 
 export const profileImage = `${SITE_URL}/soman-abbasi-profile.jpeg`;
-export const profileImageAlt = `${fullName} (Soman Abbasi) — Full-Stack Engineer & AI Integrator`;
+export const profileImageAlt = `${fullName} (Soman Abbasi) — Full-Stack Developer & AI Engineer`;
 
 export const knowsAbout = [
   "Full-Stack Development",
-  "AI Integration",
-  "React",
+  "AI Engineering",
+  "React.js",
   "Next.js",
   "TypeScript",
   "Node.js",
   "REST APIs",
   "LangChain",
   "LangGraph",
-  "RAG Pipelines",
+  "RAG",
   "AI Agents",
+  "n8n",
+  "MCP",
   "PostgreSQL",
   "MongoDB",
+  "Qdrant",
+  "FAISS",
   "Tailwind CSS",
   "Algorithms & Data Structures",
   "Competitive Programming",

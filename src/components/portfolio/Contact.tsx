@@ -1,6 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { Mail, Github, Linkedin } from "lucide-react";
+import { Mail, Github, Linkedin, Phone } from "lucide-react";
 import { SiCodeforces, SiFiverr, SiLeetcode, SiUpwork } from "react-icons/si";
 import { personalInfo } from "@/lib/data";
 
@@ -32,6 +32,16 @@ const Contact = () => {
         </p>
 
         <div className="flex flex-col items-center justify-center gap-3 mb-10 text-sm">
+          {personalInfo.phone ? (
+            <a
+              href={`tel:${personalInfo.phone.replace(/\s/g, "")}`}
+              className="glass-card inline-flex items-center gap-2 px-4 py-2 rounded-xl text-foreground hover:bg-secondary transition-all duration-300"
+              aria-label={`Call ${personalInfo.phone}`}
+            >
+              <Phone size={16} className="text-primary" />
+              {personalInfo.phone}
+            </a>
+          ) : null}
           <a
             href={`mailto:${primaryEmail}`}
             className="glass-card inline-flex items-center gap-2 px-4 py-2 rounded-xl text-foreground hover:bg-secondary transition-all duration-300"
@@ -97,10 +107,6 @@ const Contact = () => {
           </a>
         </div>
       </motion.div>
-
-      <div className="mt-20 pt-8 border-t border-border text-sm text-muted-foreground">
-        © {new Date().getFullYear()} {personalInfo.name}. All right reserved.
-      </div>
     </section>
   );
 };

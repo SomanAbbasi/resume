@@ -12,10 +12,10 @@ import {
 } from "@/lib/seo";
 
 const authorityTitle =
-  "Soman Abbasi | Muhammad Soman Shabbir Abbasi | Full-Stack Engineer & AI Integrator";
+  "Soman Abbasi | Muhammad Soman Shabbir Abbasi | Full-Stack Developer & AI Engineer";
 
 const authorityDescription =
-  "I'm Soman Abbasi (Muhammad Soman Shabbir Abbasi), a Full-Stack Engineer & AI Integrator from PUCIT. Official authority page with skills, projects, and verified profiles at somanabbasi.tech.";
+  "I'm Soman Abbasi (Muhammad Soman Shabbir Abbasi), a Full-Stack Developer & AI Engineer from PUCIT. Official authority page with skills, projects, and verified profiles at somanabbasi.tech.";
 
 export default function SomanAbbasiAuthorityPage() {
   const personJsonLd = buildPersonJsonLd(`${SITE_URL}/soman-abbasi`);
@@ -67,7 +67,7 @@ export default function SomanAbbasiAuthorityPage() {
               </figure>
               <div>
                 <h1 className="text-3xl sm:text-4xl font-bold leading-tight">
-                  Soman Abbasi — Full-Stack Engineer &amp; AI Integrator
+                  Soman Abbasi — Full-Stack Developer &amp; AI Engineer
                 </h1>
                 <p className="mt-2 text-muted-foreground font-medium">
                   {fullName}
@@ -148,8 +148,8 @@ export default function SomanAbbasiAuthorityPage() {
             <h2>Who is Soman Abbasi?</h2>
             <p>
               <strong>Soman Abbasi</strong> is the professional name of{" "}
-              <strong>{fullName}</strong>, a Full-Stack Engineer &amp; AI
-              Integrator based in Lahore, Pakistan. He builds scalable web
+              <strong>{fullName}</strong>, a Full-Stack Developer &amp; AI
+              Engineer based in Lahore, Pakistan. He builds scalable web
               applications, APIs, and intelligent software systems using React,
               Next.js, TypeScript, Node.js, and AI frameworks such as LangChain
               and LangGraph.
