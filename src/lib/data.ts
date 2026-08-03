@@ -96,8 +96,10 @@ export const projects: Project[] = [
     title: "Slack Clone",
     description:
       "Real-time messaging platform with workspace and channel architecture, role-based permissions, live synchronization, and a responsive UI.",
-    image: "/projects/nexus.jpg",
+    image: "/projects/slack.png",
     techStack: ["Next.js", "TypeScript", "Convex"],
+    githubUrl: "https://github.com/SomanAbbasi/Slack-Lite",
+
   },
   {
     id: "5",
@@ -188,7 +190,7 @@ export const experiences: Experience[] = [
     id: "1",
     title: "Full-Stack Developer Intern (AI Integrations)",
     organization: "SKAFS International (Pvt) Ltd",
-    duration: "June 2026 - Present",
+    duration: "June 2026 - August 2026",
     location: "Lahore, Pakistan",
     points: [
       "Engineered full-stack applications with AI-powered workflows, integrating LLM-based chatbots, RAG pipelines, and multi-agent orchestration systems into production environments",
@@ -200,7 +202,7 @@ export const experiences: Experience[] = [
     id: "2",
     title: "Full-Stack Developer",
     organization: "Freelance",
-    duration: "2025",
+    duration: "2025 - Present",
     location: "Remote",
     points: [
       "Delivered multiple MERN and Next.js client projects, including a full-featured food ordering platform and a healthcare management application with authentication and role-based access",
@@ -220,13 +222,13 @@ export const experiences: Experience[] = [
     type: "education",
   },
 
-  
 
-  
+
+
 ];
-  
 
- 
+
+
 
 export const achievements: Achievement[] = [
   {
