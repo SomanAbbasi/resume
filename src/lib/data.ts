@@ -5,6 +5,7 @@ export interface Project {
   image: string;
   imageFit?: "cover" | "contain";
   techStack: string[];
+  categories: Array<"Full Stack" | "AI & Agentic Systems">;
   githubUrl?: string;
   liveUrl?: string;
   featured?: boolean;
@@ -66,7 +67,8 @@ export const projects: Project[] = [
     description:
       "WhatsApp AI companion powered by LangGraph and Groq (Llama 3.3 70B) with Meta WhatsApp Cloud API for persona-driven replies. Features short-term SQLite memory, long-term per-user Qdrant memory, and multimodal image generation, understanding, and voice transcription/replies.",
     image: "/projects/whatsappAgent.png",
-    imageFit: "contain",
+    imageFit: "cover",
+    categories: ["AI & Agentic Systems"],
     techStack: [
       "Python",
       "LangGraph",
@@ -82,12 +84,25 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    id: "2",
+    title: "CallingAgent",
+    description:
+      "Hospital appointment voice dialogue system for a small clinic with safe booking boundaries, live SQLite availability, token assignment, and Asterisk-powered phone-call handling.",
+    image: "/projects/callingAgent.png",
+    imageFit: "cover",
+    categories: ["AI & Agentic Systems"],
+    techStack: ["Python", "uv", "SQLite", "Asterisk", "LangGraph", "Groq", "FastAPI"],
+    githubUrl: "https://github.com/SomanAbbasi/CallingAgent",
+    featured: true,
+  },
+  {
     id: "3",
     title: "Agentic RAG System Chatbot",
     description:
       "A production-ready multi-agent AI system using LangChain, Groq, RAG, and ReAct architecture with web search, validation loops, and Streamlit UI for self-correcting intelligent responses.",
     image: "/projects/agentic_rag_system.png",
     imageFit: "contain",
+    categories: ["AI & Agentic Systems"],
     techStack: ["Python", "LangChain", "LangGraph", "Groq", "Streamlit"],
     githubUrl: "https://github.com/SomanAbbasi/Agentic-RAG-System-Chatbot-",
   },
@@ -97,6 +112,7 @@ export const projects: Project[] = [
     description:
       "Real-time messaging platform with workspace and channel architecture, role-based permissions, live synchronization, and a responsive UI.",
     image: "/projects/slack.png",
+    categories: ["Full Stack"],
     techStack: ["Next.js", "TypeScript", "Convex"],
     githubUrl: "https://github.com/SomanAbbasi/Slack-Lite",
 
@@ -107,6 +123,7 @@ export const projects: Project[] = [
     description:
       "Full-stack food ordering application with JWT authentication, dynamic menu management, order tracking, and an admin dashboard for restaurant operations.",
     image: "/projects/quickbites.png",
+    categories: ["Full Stack"],
     techStack: ["MongoDB", "Express.js", "React", "Node.js"],
     liveUrl: "https://quickbites-flame.vercel.app/",
   },
@@ -117,6 +134,7 @@ export const projects: Project[] = [
       "High-performance, SEO-optimised site with structured content and dynamic doctor profile pages.",
     image: "/projects/hospitalwebsite.png",
     imageFit: "contain",
+    categories: ["Full Stack"],
     techStack: ["Next.js", "TypeScript"],
     githubUrl: "https://github.com/SomanAbbasi/Ruhan-Medical-Complex-Khanpur-",
     liveUrl: "https://ruhanmedicalcomplex.com/",
@@ -128,6 +146,7 @@ export const projects: Project[] = [
       "AI-powered tool that analyzes your code, detects inefficiencies, and returns an optimized version instantly.",
     image: "/projects/codeEnhancer.png",
     imageFit: "contain",
+    categories: ["AI & Agentic Systems"],
     techStack: ["Python", "Flask", "NextJs"],
     githubUrl: "https://github.com/SomanAbbasi?tab=repositories",
     liveUrl: "https://codeenhancer.vercel.app/",
