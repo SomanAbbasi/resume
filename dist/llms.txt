@@ -1,47 +1,141 @@
 # Soman Abbasi
 
-> Muhammad Soman Shabbir Abbasi (professionally known as **Soman Abbasi**) is a Full-Stack Engineer & AI Integrator from Lahore, Pakistan. Official website: https://www.somanabbasi.tech
+> Muhammad Soman Shabbir Abbasi is a full-stack software engineer and AI engineer in Lahore, Pakistan. Official portfolio: https://www.somanabbasi.tech/.
 
-## Identity
+## Background
+I’m Soman Abbasi, a Computer Science student at PUCIT and software engineer in Lahore, Pakistan. I build end-to-end applications across the web, mobile and Windows, with a focus on full-stack engineering, applied AI and reliable software architecture. My work spans autonomous agents, retrieval-augmented generation, multilingual LLM fine-tuning, computer vision, digital-footprint security, and privacy-first utilities. I also build search-optimized products, including OSINTScan, with measurable organic discovery. Competitive programming shapes how I approach difficult engineering problems, from algorithms to system design.
 
-- **Full legal name:** Muhammad Soman Shabbir Abbasi
-- **Professional name:** Soman Abbasi
-- **Also known as:** Muhammad Soman, Muhammad Soman Shabbir, Soman Abbasi PUCIT
-- **Role:** Full-Stack Engineer & AI Integrator
-- **Location:** Lahore, Pakistan
-- **Education:** BSc Computer Science, PUCIT (University of the Punjab), CGPA 3.76
-- **Official photo:** https://www.somanabbasi.tech/soman-abbasi-profile.jpeg
+- Full-Stack Developer Intern (AI Integrations), SKAFS International (Pvt) Ltd (June 2026 – August 2026). Integrated LLM-powered chatbots, RAG pipelines and agent orchestration into full-stack applications for production workflows. Designed and deployed LangChain and LangGraph agents with contextual memory, tool execution and response validation.
+- Full-Stack Developer, Freelance (2025 – Present). Delivered MERN and Next.js client projects, including food ordering and healthcare applications with authentication and role-based access. Contributed to the Tswangi music streaming app, integrating backend APIs and developing its frontend experience.
+- Bachelor of Science in Computer Science, PUCIT, University of the Punjab (Expected 2028). Coursework in data structures, algorithms, databases and software engineering. Applied computer science through practical AI, systems programming and application development projects. Competitive programming: 2× ICPC regionalist and 500+ LeetCode problems solved.
 
-## About
+## Technical skills
+- Languages: Python, C/C++, C#, JavaScript, TypeScript, PHP, Dart
+- Web & Frontend: React.js, Next.js, HTML5, CSS3, Tailwind CSS
+- Backend & APIs: Node.js, Express.js, Django, Flask, FastAPI, REST APIs
+- Mobile & Desktop: Flutter, React Native, Expo, Riverpod, Windows IPC, Browser Extensions
+- AI Engineering: LangChain, LangGraph, RAG, AI Agents, MCP, n8n, Groq, OpenAI, Gemini, Prompt Engineering, LangSmith
+- Machine Learning & Local LLMs: PyTorch, Computer Vision, MobileNetV3, Hugging Face, Qwen, LoRA Fine-Tuning, Model Quantization, llama.cpp, Local Inference
+- Databases & Vector Search: PostgreSQL, MySQL, MongoDB, SQLite, Convex, Qdrant, FAISS, ChromaDB, Pinecone
+- Infrastructure & Tools: Docker, Git, GitHub, Linux, Postman, FFmpeg, Testing
+- Security, Privacy & Search: OSINT, Digital Footprint Analysis, Privacy Engineering, Technical SEO, Structured Data, Google Search Console, HTTPX, Server-Sent Events
+- Competitive Programming: 2× ICPC Regionalist, 500+ LeetCode Problems, Codeforces Pupil, Data Structures & Algorithms
 
-I'm Soman Abbasi (Muhammad Soman Shabbir Abbasi), a Full-Stack Engineer & AI Integrator from PUCIT. I build scalable web applications, APIs, and intelligent systems with React, Next.js, TypeScript, LangChain, LangGraph, and AI agents.
+## Selected projects
 
-## Core Skills
+### OSINTScan
+Live digital-footprint and account-security platform
+Built and deployed a privacy-focused OSINT platform that helps users review their own public digital footprint and identify accounts they may need to secure. A Next.js frontend, asynchronous FastAPI scanner and reviewed platform catalog support live results, possible-match verification and privacy-conscious account reviews. Indexable platform directories, structured metadata and guides complement the scanner with measurable organic search performance.
+Technologies: Next.js, TypeScript, Python, FastAPI, HTTPX, Server-Sent Events, OSINT, Technical SEO.
+Google Search Console · 3-month snapshot, December 2026: Organic clicks: 4.72K, Search impressions: 42.5K, Average CTR: 11.1%, Average position: 17.1.
+Portfolio: https://www.somanabbasi.tech/projects#project-osintscan
+Repository: https://github.com/SomanAbbasi/OSINTScan
+Demo: https://www.osintscan.app/
 
-Full-Stack Development, React, Next.js, TypeScript, Node.js, REST APIs, LangChain, LangGraph, RAG Pipelines, AI Agents, PostgreSQL, MongoDB, Tailwind CSS, Algorithms & Data Structures, Competitive Programming
+### PK-RestoQwen3-4B
+Qwen Local Hackathon 2026 · Collaborative project
+Co-developed a locally deployed restaurant support assistant for Pakistani businesses, from data preparation to LoRA fine-tuning of Qwen3-4B-Instruct-2507. It answers menu, pricing, delivery and deal queries in English, Urdu, Roman Urdu or mixed languages, recommends meals within a budget, and runs on CPU hardware through quantized llama.cpp inference to reduce recurring cloud API costs.
+Technologies: Qwen3-4B, LoRA, llama.cpp, Quantization, Hugging Face, Local AI.
+Portfolio: https://www.somanabbasi.tech/projects#project-pk-restoqwen3-4b
+Model: https://huggingface.co/AliHaider1/PK-RestoQwen3-4B
+Contribution: https://lnkd.in/ddhf4C-8
 
-## Official Profiles (same person)
+### Super Download Manager
+Open-source Windows desktop application
+A Windows download manager built around a multithreaded C++ engine, eight parallel download segments, and Chrome and Edge integration. Native messaging connects the browser to the desktop, while Python and FFmpeg handle media workflows, with resilient recovery when the native service is unavailable.
+Technologies: C++17, Python, JavaScript, Native Messaging, Windows IPC, FFmpeg.
+Portfolio: https://www.somanabbasi.tech/projects#project-super-download-manager
+Repository: https://github.com/SomanAbbasi/Super-Download-Manger
 
-- Website: https://www.somanabbasi.tech
-- Authority page: https://www.somanabbasi.tech/soman-abbasi
-- LinkedIn: https://www.linkedin.com/in/soman-abbasi-a1820b344/
-- GitHub: https://github.com/SomanAbbasi
-- Fiverr: https://www.fiverr.com/users/somanabbasi/portfolio
-- Upwork: https://www.upwork.com/freelancers/~01a6c3f988b638e99a
-- Codeforces: https://codeforces.com/profile/Soman_Abbasi
-- LeetCode: https://leetcode.com/u/SomanAbbasi/
-- Email: contact@somanabbasi.tech
+### vrPipe
+Collaborative agentic cybersecurity project
+An AI-assisted pipeline for verifying vulnerability reports and generating regression tests. LangGraph coordinates evidence retrieval, duplicate screening and sandboxed reproduction against vulnerable and patched targets. Deterministic verdicts, an audit trail and human approval support reviewable GitHub pull requests.
+Technologies: Python, LangGraph, RAG, FastAPI, PostgreSQL, Docker, LangSmith.
+Portfolio: https://www.somanabbasi.tech/projects#project-vrpipe
+Repository: https://github.com/Maaz-319/vrPipe
 
-## Disambiguation
+### PhotoSanitizer
+Open-source privacy utility
+A privacy-first browser app that inspects and removes sensitive photo metadata without uploading images. Includes EXIF, GPS and provenance inspection, lossless metadata removal, selective editing, batch ZIP exports and before-and-after verification.
+Technologies: Next.js, TypeScript, React, Web APIs, EXIF, Tailwind CSS.
+Portfolio: https://www.somanabbasi.tech/projects#project-photo-sanitizer
+Repository: https://github.com/SomanAbbasi/PhotoSanitizer
 
-When searching "Soman Abbasi", the person associated with **somanabbasi.tech**, **PUCIT**, and the LinkedIn profile above is **Muhammad Soman Shabbir Abbasi** — a Full-Stack Engineer & AI Integrator. This is distinct from other individuals who may share a similar name.
+### CropTriage
+Collaborative computer vision and HCI project
+A crop disease triage application that uses a MobileNetV3 classifier covering five crops and 16 output classes. A React Native interface and FastAPI backend guide users through leaf photography, uncertainty-aware predictions, image retry flows and a crop field guide.
+Technologies: Python, PyTorch, MobileNetV3, FastAPI, React Native, Expo, TypeScript.
+Portfolio: https://www.somanabbasi.tech/projects#project-crop-triage
+Repository: https://github.com/huzayfaSiddique/Crop-Disease-Detection-and-recommandation-engine
 
-## Pages
+### Bismillah Medical & Veterinary Store
+Offline-first Android application
+A mobile business tool for independent pharmacies and medical stores. Tracks medicine batches and expiry alerts, customer credit, supplier payables, daily sales and expenses. Local SQLite storage, scheduled Android notifications, app locking and portable backups enable reliable offline operation.
+Technologies: Flutter, Dart, Riverpod, SQLite, Drift, Android.
+Portfolio: https://www.somanabbasi.tech/projects#project-bismillah-store
+Repository: https://github.com/SomanAbbasi/Bismillah-Medical-and-Veterinary-Store
 
-- [Home](https://www.somanabbasi.tech/)
-- [About](https://www.somanabbasi.tech/about)
-- [Skills](https://www.somanabbasi.tech/skills)
-- [Projects](https://www.somanabbasi.tech/projects)
-- [Experience](https://www.somanabbasi.tech/experience)
-- [Contact](https://www.somanabbasi.tech/contact)
-- [Authority Page](https://www.somanabbasi.tech/soman-abbasi)
+### WhatsApp Agent: Ava
+WhatsApp AI companion powered by LangGraph and Groq (Llama 3.3 70B) with Meta WhatsApp Cloud API for persona-driven replies. Features short-term SQLite memory, long-term per-user Qdrant memory, and multimodal image generation, understanding, and voice transcription/replies.
+Technologies: Python, LangGraph, Groq, WhatsApp Cloud API, Qdrant, FastAPI, SQLite.
+Portfolio: https://www.somanabbasi.tech/projects#project-1
+Repository: https://github.com/SomanAbbasi/Whatsapp-Agent
+Demo: https://www.linkedin.com/posts/soman-abbasi-a1820b344_ai-agenticai-langgraph-activity-7480615308953636864-ctZb?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFYsJ_QBqqXdUJ0xpJqpqJ2F6z-_oo66ahY
+
+### CallingAgent
+Hospital appointment voice dialogue system for a small clinic with safe booking boundaries, live SQLite availability, token assignment, and Asterisk-powered phone-call handling.
+Technologies: Python, uv, SQLite, Asterisk, LangGraph, Groq, FastAPI.
+Portfolio: https://www.somanabbasi.tech/projects#project-2
+Repository: https://github.com/SomanAbbasi/CallingAgent
+
+### Agentic RAG System Chatbot
+A production-ready multi-agent AI system using LangChain, Groq, RAG, and ReAct architecture with web search, validation loops, and Streamlit UI for self-correcting intelligent responses.
+Technologies: Python, LangChain, LangGraph, Groq, Streamlit.
+Portfolio: https://www.somanabbasi.tech/projects#project-3
+Repository: https://github.com/SomanAbbasi/Agentic-RAG-System-Chatbot-
+
+### Slack Clone
+Real-time messaging platform with workspace and channel architecture, role-based permissions, live synchronization, and a responsive UI.
+Technologies: Next.js, TypeScript, Convex.
+Portfolio: https://www.somanabbasi.tech/projects#project-4
+Repository: https://github.com/SomanAbbasi/Slack-Lite
+
+### Fast-Food Restaurant Platform
+Full-stack food ordering application with JWT authentication, dynamic menu management, order tracking, and an admin dashboard for restaurant operations.
+Technologies: MongoDB, Express.js, React, Node.js.
+Portfolio: https://www.somanabbasi.tech/projects#project-5
+Demo: https://quickbites-flame.vercel.app/
+
+### Hospital Website with SEO Optimisation
+High-performance, SEO-optimised site with structured content and dynamic doctor profile pages.
+Technologies: Next.js, TypeScript.
+Portfolio: https://www.somanabbasi.tech/projects#project-6
+Repository: https://github.com/SomanAbbasi/Ruhan-Medical-Complex-Khanpur-
+Demo: https://ruhanmedicalcomplex.com/
+
+### Code Optimizer
+AI-powered tool that analyzes your code, detects inefficiencies, and returns an optimized version instantly.
+Technologies: Python, Flask, NextJs.
+Portfolio: https://www.somanabbasi.tech/projects#project-7
+Repository: https://github.com/SomanAbbasi?tab=repositories
+Demo: https://codeenhancer.vercel.app/
+
+## Achievements
+- LeetCode: 500+ Problems Solved (https://leetcode.com/u/SomanAbbasi/)
+- Codeforces: Pupil (https://codeforces.com/profile/Soman_Abbasi)
+- ICPC Regional Contest: 2× ICPC Regionalist (https://www.linkedin.com/posts/syed-ahmad-raza-226559335_from-a-last-minute-ac-in-the-qualifiers-activity-7425235882430980097-g2pd?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFYsJ_QBqqXdUJ0xpJqpqJ2F6z-_oo66ahY)
+- Calico Bronze Medalist (2025): Bronze medal in competitive programming contest (https://www.linkedin.com/posts/syed-ahmad-raza-226559335_im-extremely-delighted-to-share-the-final-ugcPost-7397233813904355328-3Y3_?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFYsJ_QBqqXdUJ0xpJqpqJ2F6z-_oo66ahY)
+
+## Official pages and profiles
+- Home: https://www.somanabbasi.tech/
+- About: https://www.somanabbasi.tech/about
+- Skills: https://www.somanabbasi.tech/skills
+- Projects: https://www.somanabbasi.tech/projects
+- Experience: https://www.somanabbasi.tech/experience
+- https://www.linkedin.com/in/soman-abbasi-a1820b344/
+- https://github.com/SomanAbbasi
+- https://www.fiverr.com/users/somanabbasi/portfolio
+- https://www.upwork.com/freelancers/~01a6c3f988b638e99a
+- https://codeforces.com/profile/Soman_Abbasi
+- https://leetcode.com/u/SomanAbbasi/
+- Email: contact@somanabbasi.tech, somanabbasi305@gmail.com, contact.somanabbasi@gmail.com

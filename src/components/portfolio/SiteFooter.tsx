@@ -1,15 +1,12 @@
 import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { useTheme } from "next-themes";
-import { Github, Linkedin, Mail, MapPin, Phone, FileText } from "lucide-react";
+import { Github, Linkedin, Mail, MapPin, FileText } from "lucide-react";
 import { SiCodeforces, SiFiverr, SiLeetcode, SiUpwork } from "react-icons/si";
 import { navLinks, personalInfo } from "@/lib/data";
 import { profileImageAlt } from "@/lib/seo";
 
-const footerLinks = [
-  ...navLinks,
-  { label: "Authority Page", href: "/soman-abbasi" },
-];
+const footerLinks = navLinks;
 
 const socialLinks = [
   { icon: Github, href: personalInfo.github, label: "GitHub" },
@@ -40,7 +37,7 @@ const SiteFooter = () => {
     .slice(0, 2);
 
   return (
-    <footer className="border-t border-border bg-card/30">
+    <footer id="profile-links" className="border-t border-border bg-card/30">
       <div className="section-container py-12 lg:py-16">
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div className="sm:col-span-2 lg:col-span-1">
@@ -98,29 +95,17 @@ const SiteFooter = () => {
 
           <div>
             <h3 className="text-sm font-semibold text-foreground tracking-wide">
-              Contact
+              Email & Resume
             </h3>
             <ul className="mt-4 space-y-3 text-sm">
-              <li>
-                <a
-                  href={`mailto:${personalInfo.secondaryEmail}`}
-                  className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
-                >
-                  <Mail size={15} className="shrink-0 text-primary" />
-                  {personalInfo.secondaryEmail}
-                </a>
-              </li>
-              {personalInfo.phone ? (
-                <li>
-                  <a
-                    href={`tel:${personalInfo.phone.replace(/\s/g, "")}`}
-                    className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
-                  >
-                    <Phone size={15} className="shrink-0 text-primary" />
-                    {personalInfo.phone}
+              {[personalInfo.secondaryEmail, personalInfo.additionalEmail, personalInfo.email].map((email) => (
+                <li key={email}>
+                  <a href={`mailto:${email}`} className="inline-flex items-center gap-2 break-all text-muted-foreground hover:text-foreground transition-colors">
+                    <Mail size={15} className="shrink-0 text-primary" />
+                    {email}
                   </a>
                 </li>
-              ) : null}
+              ))}
               <li>
                 <a
                   href={personalInfo.resumeUrl}
@@ -170,10 +155,7 @@ const SiteFooter = () => {
             >
               somanabbasi.tech
             </a>
-            <span className="hidden sm:inline text-border">|</span>
-            <a href="/llms.txt" className="hover:text-foreground transition-colors">
-              AI Profile
-            </a>
+
           </div>
         </div>
       </div>

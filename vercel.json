@@ -1,5 +1,7 @@
 {
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/soman-abbasi", "destination": "/about", "permanent": true },
+    { "source": "/contact", "destination": "/#profile-links", "permanent": true }
   ]
 }

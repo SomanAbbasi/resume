@@ -46,13 +46,24 @@ const Navbar = () => {
     setMobileOpen(false);
   }, [location.pathname, location.hash]);
 
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setMobileOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [mobileOpen]);
+
   return (
     <motion.nav
-      initial={{ y: -80 }}
+      initial={false}
       animate={{ y: 0 }}
       transition={{ duration: 0.5, ease: "easeOut" }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "glass-card py-3" : "py-5"
+      className={`fixed top-0 left-0 right-0 z-50 transition-[background-color,padding,border-color] duration-300 border-b ${
+        scrolled || mobileOpen
+          ? "bg-background/90 backdrop-blur-lg border-border py-2 sm:py-3"
+          : "border-transparent py-3 sm:py-5"
       }`}
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
@@ -109,7 +120,7 @@ const Navbar = () => {
           <button
             type="button"
             onClick={() => setTheme(isDark ? "light" : "dark")}
-            className="glass-card w-11 h-11 flex items-center justify-center glow-hover text-muted-foreground hover:text-foreground transition-colors"
+            className="glass-card w-10 h-10 sm:w-11 sm:h-11 flex items-center justify-center glow-hover text-muted-foreground hover:text-foreground transition-colors"
             aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
             title={isDark ? "Light mode" : "Dark mode"}
           >
@@ -118,9 +129,12 @@ const Navbar = () => {
 
           {/* Mobile menu toggle */}
           <button
-            className="md:hidden text-foreground"
+            type="button"
+            className="md:hidden -mr-2 flex h-11 w-11 items-center justify-center rounded-lg text-foreground hover:bg-secondary transition-colors"
             onClick={() => setMobileOpen(!mobileOpen)}
-            aria-label="Toggle menu"
+            aria-label={mobileOpen ? "Close menu" : "Open menu"}
+            aria-expanded={mobileOpen}
+            aria-controls="mobile-menu"
           >
             {mobileOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -134,14 +148,18 @@ const Navbar = () => {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden glass-card mt-2 mx-4 rounded-lg overflow-hidden"
+            id="mobile-menu"
+            className="md:hidden overflow-hidden"
           >
-            <div className="flex flex-col gap-1 p-4">
+            <div className="max-w-6xl mx-auto flex flex-col gap-1 px-4 sm:px-6 pt-2 pb-3">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
                   to={link.href}
-                  className="text-sm font-medium py-2 px-3 rounded-md text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors"
+                  className={`text-base font-medium py-3 px-3 rounded-md hover:text-foreground hover:bg-secondary transition-colors ${
+                    active === link.href ? "text-foreground bg-secondary/60" : "text-muted-foreground"
+                  }`}
+
                 >
                   {link.label}
                 </Link>

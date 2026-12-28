@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowDown, FileText, Github, Linkedin } from "lucide-react";
+import { ArrowDown, FileText, Github, Linkedin, Mail } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { useTheme } from "next-themes";
 import { SiFiverr, SiUpwork } from "react-icons/si";
@@ -28,7 +28,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden">
+    <section className="relative min-h-screen min-h-[100svh] flex items-center overflow-hidden pt-16 pb-10 sm:pt-20">
       {/* Background gradient */}
       <div
         className="absolute inset-0 animate-gradient opacity-30"
@@ -51,7 +51,7 @@ const Hero = () => {
         <div className="grid gap-12 items-center lg:grid-cols-2">
           <div className="max-w-3xl">
             <motion.div
-              initial={{ opacity: 0, y: 30 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
             >
@@ -61,17 +61,17 @@ const Hero = () => {
             </motion.div>
 
             <motion.h1
-              initial={{ opacity: 0, y: 30 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
-              className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-4 leading-tight"
+              className="text-[2.75rem] sm:text-6xl lg:text-7xl font-bold mb-4 leading-tight break-words"
             >
               {personalInfo.name}
               <span className="gradient-text">.</span>
             </motion.h1>
 
             <motion.h2
-              initial={{ opacity: 0, y: 30 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-2xl sm:text-3xl font-semibold text-muted-foreground mb-6"
@@ -80,7 +80,7 @@ const Hero = () => {
             </motion.h2>
 
             <motion.p
-              initial={{ opacity: 0, y: 30 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.3 }}
               className="text-lg text-muted-foreground max-w-xl mb-10 leading-relaxed"
@@ -89,14 +89,14 @@ const Hero = () => {
             </motion.p>
 
             <motion.div
-              initial={{ opacity: 0, y: 30 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
-              className="flex flex-wrap gap-4"
+              className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4"
             >
               <Link
                 to="/projects"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-medium text-primary-foreground transition-all duration-300 glow-hover"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-medium text-primary-foreground transition-all duration-300 glow-hover"
                 style={{ background: "var(--gradient-primary)" }}
               >
                 View Projects
@@ -105,7 +105,7 @@ const Hero = () => {
               <a
                 href={personalInfo.resumeUrl}
                 download
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-medium border border-border text-foreground hover:bg-secondary transition-all duration-300"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-medium border border-border text-foreground hover:bg-secondary transition-all duration-300"
               >
                 <FileText size={16} />
                 Download Resume
@@ -113,10 +113,10 @@ const Hero = () => {
             </motion.div>
 
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.5 }}
-              className="mt-6 flex items-center gap-3"
+              className="mt-6 flex flex-wrap items-center gap-3"
             >
               <a
                 href={personalInfo.github}
@@ -135,6 +135,9 @@ const Hero = () => {
                 aria-label="LinkedIn"
               >
                 <Linkedin size={20} />
+              </a>
+              <a href={`mailto:${personalInfo.additionalEmail}`} aria-label="Email Soman Abbasi" className="glass-card w-11 h-11 flex items-center justify-center glow-hover text-muted-foreground hover:text-foreground transition-colors">
+                <Mail size={20} />
               </a>
               {personalInfo.fiverr ? (
                 <a
@@ -166,7 +169,7 @@ const Hero = () => {
           </div>
 
           <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
+            initial={false}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.7, delay: 0.15 }}
             className="flex justify-center lg:justify-end mt-12 lg:mt-0"
@@ -219,7 +222,7 @@ const Hero = () => {
 
       {/* Scroll indicator */}
       <motion.div
-        className="absolute bottom-8 left-1/2 -translate-x-1/2"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 hidden sm:block"
         animate={{ y: [0, 8, 0] }}
         transition={{ duration: 2, repeat: Infinity }}
       >

@@ -94,6 +94,11 @@
   }
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  img, video {
+    max-width: 100%;
   }
 }
 
